@@ -1,0 +1,49 @@
+USER: I am a CSE AIML student. What should I learn?
+AI RESPONSE:
+ AI/ML Roadmap:
+- Learn Python + NumPy + Pandas
+- Study ML basics: regression, classification, clustering
+- Learn Scikit-learn and a DL framework
+- Build projects: prediction, NLP, vision
+- Show projects on GitHub
+--------------------------------------------------
+USER: How do I prepare for cloud computing?
+AI RESPONSE:
+ General Career Advice:
+- Identify interests
+- Learn relevant basics
+- Build small projects
+- Improve resume and communication
+- Apply for internships
+--------------------------------------------------
+USER: Is cybersecurity a good field?
+AI RESPONSE:
+ Cybersecurity Roadmap:
+- Learn Networking + Linux basics
+- Explore ethical hacking fundamentals
+- Practice on TryHackMe
+- Learn common tools (Wireshark, Burp)
+--------------------------------------------------
+USER: How can I improve my resume?
+AI RESPONSE:
+ Resume Tips:
+- Keep one page, clean format
+- Add 1–2 projects with links
+- Highlight top technical skills
+- Use action verbs (Built, Designed, Implemented)
+--------------------------------------------------
+USER: I am from ECE. What are my options?
+AI RESPONSE:
+ ECE to IT Options:
+- Learn Python or Embedded C depending on interest
+- Try embedded/IoT or switch to software
+- Build a mini project and document it
+--------------------------------------------------
+USER: How can I switch from mechanical to IT?
+AI RESPONSE:
+ Switching to IT:
+- Learn Python + SQL
+- Choose one entry track (Data, Testing, Dev)
+- Build 1–2 beginner projects
+- Apply for internships/trainee roles
+--------------------------------------------------
